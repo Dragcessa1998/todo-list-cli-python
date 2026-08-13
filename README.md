@@ -1,23 +1,19 @@
-# Python Hello
+# Todo List CLI in Python
 
-The most basic boilerplate to start a Python project at 4Geeks is to start your very first Python project from scratch.
+A standard-library command-line tool for adding, listing, deleting, saving, and loading pending tasks.
 
-## What to do next?
-
-Open the `main.py` file and start writing your code.
-
-Execute your code by typing the following command on your terminal:
+## Run the application
 
 ```bash
-$ python main.py
+python3 app.py
 ```
 
-You can create and include as many python files (a.k.a. modules) as you want using the import statements.
+The menu supports an unlimited number of tasks during one session. Tasks are shown with one-based positions and can be persisted to `todos.csv` for the next run.
 
-## Requirements
+## Run the tests
 
-Make sure you have Python installed in your computer. We strongly recommend [installing Python through Pyenv ](https://4geeks.com/how-to/what-is-pyenv-and-how-to-install-pyenv) to avoid version conflicts in the future.
+```bash
+python3 test.py
+```
 
-### Contributors
-
-This template was built as part of the [4Geeks Python Resources](https://4geeks.com/technology/python) for learning at [4Geeks.com](https://4geeks.com) by [Alejandro Sanchez](https://twitter.com/alesanchezr) and [many other contributors](https://github.com/4GeeksAcademy/python-hello/graphs/contributors).
+The test suite covers task creation, numbered output, deletion, validation, CSV round trips (including commas in titles), missing files, and the complete CLI flow.

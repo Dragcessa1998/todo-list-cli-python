@@ -1,23 +1,19 @@
-# Python Hello
+# Lista de tareas CLI en Python
 
-El boilerplate más básico para comenzar un proyecto en Python en 4Geeks. Inicia tu primer proyecto en Python desde cero.
+Herramienta de línea de comandos construida únicamente con la biblioteca estándar de Python. Permite añadir, listar, eliminar, guardar y cargar tareas pendientes.
 
-## ¿Qué hacer a continuación?
-
-Abre el archivo `main.py` y comienza a escribir tu código.
-
-Ejecuta tu código escribiendo el siguiente comando en tu terminal:
+## Ejecutar la aplicación
 
 ```bash
-$ python main.py
+python3 app.py
 ```
 
-Puedes crear e incluir tantos archivos de Python (también conocidos como módulos) como desees utilizando las declaraciones de importación.
+El menú admite tantas tareas como sean necesarias durante una misma sesión. La lista muestra posiciones numéricas desde 1 y puede guardarse en `todos.csv` para recuperarla en otra ejecución.
 
-## Requisitos
+## Ejecutar las pruebas
 
-Asegúrate de tener Python instalado en tu computadora. Te recomendamos encarecidamente [instalar Python a través de Pyenv](https://4geeks.com/es/how-to/que-es-pyenv-y-como-instalar-pyenv) para evitar conflictos de versiones en el futuro.
+```bash
+python3 test.py
+```
 
-### Contribuidores
-
-Esta plantilla fue creada como parte de los [Recursos de Python de 4Geeks](https://4geeks.com/es/technology/python) para el aprendizaje en [4Geeks.com](https://4geeks.com) por [Alejandro Sanchez](https://twitter.com/alesanchezr) y [muchos otros contribuyentes](https://github.com/4GeeksAcademy/python-hello/graphs/contributors).
+Las pruebas cubren altas, listado numerado, eliminación, validaciones, persistencia CSV —incluidos títulos con comas—, archivos ausentes y el flujo CLI completo.
